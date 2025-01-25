@@ -16,6 +16,8 @@ Before installing Labshock, ensure you have the following:
 - Linux: Docker Engine
 - Windows: Docker Desktop
 
+3. **Git (optional)**
+
 4. **Minimum System Requirements**:
    - RAM 2 GB
    - HDD 10 GB
@@ -23,7 +25,9 @@ Before installing Labshock, ensure you have the following:
 
 ---
 
-## Install Docker on Linux
+## Install Docker
+
+### Install Docker on Linux
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/)
 
@@ -67,7 +71,7 @@ docker run hello-world
 ```
 
 
-## Install Docker on Windows
+### Install Docker on Windows
 
 1. [System requirements](https://docs.docker.com/desktop/setup/install/windows-install/#system-requirements)
 WSL version 1.1.3.0 or later.
@@ -81,8 +85,19 @@ WSL version 1.1.3.0 or later.
 8. When the installation is successful, select Close to complete the installation process.
 9. Start Docker Desktop
 
+## Install Git
 
-## Installation Labshock
+1. Check Official installation [Guides](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+2. Use apt to install on Linux
+```bash
+sudo apt install git-all
+```
+
+3. Download from [website](https://git-scm.com/download/win) and click install on Windows
+
+
+## Install Labshock
 
 1. Open your terminal (Linux/Mac) or Command Prompt (Windows)
 
