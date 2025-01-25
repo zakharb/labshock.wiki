@@ -1,4 +1,4 @@
-## Welcome to the Labshock Wiki
+## Welcome to Labshock Wiki
 
 Labshock is an project designed to help individuals and organizations set up virtual ICS (Industrial Control System) labs. 
 
