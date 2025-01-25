@@ -2,6 +2,8 @@
 
 Labshock is an project designed to help individuals and organizations set up virtual ICS (Industrial Control System) labs. 
 
+***
+
 These labs are used for :
 - learning PLC 
 - learning SCADA
@@ -26,7 +28,7 @@ This wiki provides detailed guides and documentation to help you:
 
 ## Key Resources
 
-- **Getting Started**: [Quickstart Guide](#)
+- **Getting Started**: [Quickstart Guide](https://github.com/zakharb/labshock/wiki/How-to-Install-Docker)
 - **Lab Configuration**: [Lab Setup Documentation](#)
 - **Lab Services**: [Advanced Services Setup](#)
 - **Attack Scenarios**: [Simulation Guides](#)
