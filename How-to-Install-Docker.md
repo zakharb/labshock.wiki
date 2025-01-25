@@ -23,7 +23,7 @@ Before installing Labshock, ensure you have the following:
 
 ---
 
-## Installation Steps Linux
+## Install Docker on Linux
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/)
 
@@ -67,7 +67,7 @@ docker run hello-world
 ```
 
 
-## Installation Steps Windows
+## Install Docker on Windows
 
 1. [System requirements](https://docs.docker.com/desktop/setup/install/windows-install/#system-requirements)
 WSL version 1.1.3.0 or later.
@@ -88,13 +88,7 @@ WSL version 1.1.3.0 or later.
 8. Start Docker Desktop
 
 
-Welcome to the Labshock installation guide! 
-
-Follow these steps to get your virtual ICS lab up and running.
-
-Before installing Labshock, ensure you have installed [Docker](https://github.com/zakharb/labshock/wiki/How-to-Install-Docker)
-
-## Installation Steps
+## Installation Labshock
 
 1. Open your terminal (Linux/Mac) or Command Prompt (Windows)
 
@@ -135,4 +129,6 @@ docker-compose up
 
 ---
 
-**Next Steps:** Install Labshock! Visit the [Labshock Installation Guide](https://github.com/zakharb/labshock/wiki/How-to-Install-Labshock) to learn more.
+Next Steps: Start configuring your lab! Visit the Labshock [Configuration Guide](#) to learn more.
+
+Happy testing with Labshock!
