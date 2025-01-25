@@ -72,20 +72,14 @@ docker run hello-world
 1. [System requirements](https://docs.docker.com/desktop/setup/install/windows-install/#system-requirements)
 WSL version 1.1.3.0 or later.
 
-- Windows 11 64-bit: Home or Pro version 22H2 or higher, or Enterprise or Education version 22H2 or higher.
-- Windows 10 64-bit: Minimum required is Home or Pro 22H2 (build 19045) or higher, or Enterprise or Education 22H2 (build 19045) or higher.
-- Turn on the WSL 2 feature on Windows. For detailed instructions, refer to the [Microsoft documentation](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
-- For more information on setting up WSL 2 with Docker Desktop, see [WSL](https://docs.docker.com/desktop/features/wsl/).
-
-2. Download the [installer](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=docs-driven-download-win-amd64) or from the [release notes](https://docs.docker.com/desktop/release-notes/)
-
-3. Double-click Docker Desktop Installer.exe to run the installer.
-
-4. When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend.
-5. If your system only supports one of the two options, you won't be able to select which backend to use.
-6. Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
-7. When the installation is successful, select Close to complete the installation process.
-8. Start Docker Desktop
+2. Turn on the WSL 2 feature: refer to the [Microsoft documentation](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+3. Download the [installer](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=docs-driven-download-win-amd64) or from the [release notes](https://docs.docker.com/desktop/release-notes/)
+4. Double-click `Docker Desktop Installer.exe` to run the installer.
+5. When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected.
+6. If your system only supports one of the two options, you won't be able to select which backend to use.
+7. Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
+8. When the installation is successful, select Close to complete the installation process.
+9. Start Docker Desktop
 
 
 ## Installation Labshock
