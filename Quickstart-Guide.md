@@ -27,7 +27,7 @@ Before installing Labshock, ensure you have the following:
 
 ## Install Docker
 
-### Linux
+### Install Docker on Linux
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/)
 
@@ -71,7 +71,7 @@ docker run hello-world
 ```
 
 
-### Windows
+### Install Docker on Windows
 
 1. [System requirements](https://docs.docker.com/desktop/setup/install/windows-install/#system-requirements)
 WSL version 1.1.3.0 or later.
