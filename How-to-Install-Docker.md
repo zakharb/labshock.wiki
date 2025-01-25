@@ -90,4 +90,4 @@ WSL version 1.1.3.0 or later.
 
 ---
 
-**Next Steps:** Install Labshock! Visit the [Labshock Installation Guide](#) to learn more.
+**Next Steps:** Install Labshock! Visit the [Labshock Installation Guide](https://github.com/zakharb/labshock/wiki/How-to-Install-Labshock) to learn more.
