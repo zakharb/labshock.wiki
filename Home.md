@@ -1,8 +1,6 @@
-# Welcome to the Labshock Wiki
+## Welcome to the Labshock Wiki
 
 Labshock is an project designed to help individuals and organizations set up virtual ICS (Industrial Control System) labs. 
-
-***
 
 These labs are used for :
 - learning PLC 
@@ -12,7 +10,6 @@ These labs are used for :
 - practicing detection and response 
 - us it in a safe, controlled environment
 
----
 
 ## What You’ll Find Here
 
@@ -24,7 +21,6 @@ This wiki provides detailed guides and documentation to help you:
 4. **Develop and Test SIEM Rules:** Use Labshock to create and validate OT SIEM rules and detection techniques.
 5. **Expand Your Lab:** Instructions for adding advanced services like Engineering Workstations, Penetration Testing Stations, and more.
 
----
 
 ## Key Resources
 
@@ -35,7 +31,6 @@ This wiki provides detailed guides and documentation to help you:
 - **Community**: [Join the Discussion on Discord](#)
 - **Contributing**: [How to Contribute to Labshock](#)
 
----
 
 ## Join the Community
 
@@ -45,7 +40,6 @@ Stay connected with the Labshock community to share insights, ask questions, and
 - **GitHub Repository**: [Labshock on GitHub](https://github.com/zakharb/labshock)
 - **LinkedIn Updates**: [Follow Labshock](https://www.linkedin.com/in/zakharb/)
 
----
 
 ## Support and Feedback
 
@@ -53,7 +47,6 @@ Have questions or need support? Visit our [Discord Server](https://discord.gg/bp
 
 We’re always looking to improve. Share your feedback to make Labshock better for everyone.
 
----
 
 **Happy Learning and Testing with Labshock!**
 
