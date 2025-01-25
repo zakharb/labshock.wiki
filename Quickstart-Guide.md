@@ -1,8 +1,7 @@
-# Getting Started: How to Install Labshock
+Welcome to the Labshock installation guide! 
 
-Welcome to the Labshock installation guide! Follow these steps to get your virtual ICS lab up and running.
+Follow these steps to get your virtual ICS lab up and running.
 
----
 
 ## Prerequisites
 
@@ -117,8 +116,7 @@ docker-compose build
 docker-compose up
 ```
 
-## Update Steps
-
+## Update Labshock
 
 1. Navigate to folder where Labshock located
 
