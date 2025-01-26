@@ -72,9 +72,9 @@ docker run hello-world
 
 ### Install Docker on Windows
 
+0. If you are using VMs: enable "Virtualize intel VT-x/EPT or AMD-V/RVI" or "Nested VT-x/AMD-V" or similar options
 1. [System requirements](https://docs.docker.com/desktop/setup/install/windows-install/#system-requirements)
 WSL version 1.1.3.0 or later.
-
 2. Turn on the WSL 2 feature: refer to the [Microsoft documentation](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 3. Download the [installer](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=docs-driven-download-win-amd64) or from the [release notes](https://docs.docker.com/desktop/release-notes/)
 4. Double-click `Docker Desktop Installer.exe` to run the installer.
