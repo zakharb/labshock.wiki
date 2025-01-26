@@ -24,7 +24,7 @@ This wiki provides detailed guides and documentation to help you:
 
 ## Key Resources
 
-- **Getting Started**: [Quickstart Guide](https://github.com/zakharb/labshock/wiki/How-to-Install-Docker)
+- **Getting Started**: [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
 - **Lab Configuration**: [Lab Setup Documentation](#)
 - **Lab Services**: [Advanced Services Setup](#)
 - **Attack Scenarios**: [Simulation Guides](#)
