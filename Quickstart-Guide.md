@@ -10,6 +10,7 @@ Before installing Labshock, ensure you have the following:
 1. **Operating System**:
 - Linux: Debian Bookworm 12
 - Windows: 10/11
+- MacOS v15
    
 2. **Docker**:
 - Linux: Docker Engine
@@ -83,6 +84,21 @@ WSL version 1.1.3.0 or later.
 7. Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
 8. When the installation is successful, select Close to complete the installation process.
 9. Start Docker Desktop
+
+### Install Docker on MacOS
+0. `Podman` Desktop application version : v1.15.0
+1. Install `Compose` extension by going to settings and then resources in Podman Desktop application : v2.32.4 
+2. Verify Compose version with command:
+```bash
+podman compose version
+```
+3. Add path, if its not already there with this command:
+```bash
+echo $PATH
+export PATH=$PATH:/usr/local/bin
+```
+4. Use `podman` command instead of `docker`
+
 
 ## Install Git
 
