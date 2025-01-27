@@ -119,7 +119,7 @@ sudo apt install git-all
 2. Run the following command:
 ```bash
 git clone https://github.com/zakharb/labshock.git
-cd labshock
+cd labshock/labshock
 ```
 
 3. Build Labshock
