@@ -27,7 +27,7 @@ Before installing Labshock, ensure you have the following:
 
 ## Install Docker
 
-### Install Docker on Linux
+### Install Docker on Debian
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/)
 
