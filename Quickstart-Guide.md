@@ -9,6 +9,7 @@ Before installing Labshock, ensure you have the following:
 
 1. **Operating System**:
 - Linux: Debian Bookworm 12
+- Linux: Ubuntu 24.04
 - Windows: 10/11
 - MacOS v15
    
@@ -29,7 +30,7 @@ Before installing Labshock, ensure you have the following:
 
 ### Install Docker on Debian
 
-1. Check Official installation [Guides](https://docs.docker.com/engine/install/)
+1. Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
 
 2. Uninstall old versions
 ```bash
@@ -55,21 +56,52 @@ sudo apt-get update
 
 4. Install the Docker packages
 ```bash
-sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
 ```
 
-6. To run Docker without root privileges
+### Install Docker on Ubuntu
+
+1. Check Official installation [Guides](https://docs.docker.com/engine/install/ubuntu/)
+
+2. Uninstall old versions
+```bash
+for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
+```
+
+3. Set up Docker's apt repository
+```bash
+# Add Docker's official GPG key:
+sudo apt-get update
+sudo apt-get install ca-certificates curl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+
+# Add the repository to Apt sources:
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+  $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt-get update
+```
+
+4. Install the Docker packages
+```bash
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
+```
+
+### Linux run & check docker
+1. To run Docker without root privileges
 ```bash
 sudo groupadd docker
 sudo usermod -aG docker $USER
 newgrp docker
 ```
 
-5. Verify that the installation is successful by running the hello-world image
+2. Verify that the installation is successful by running the hello-world image
 ```bash
 docker run hello-world
 ```
-
 
 ### Install Docker on Windows
 
