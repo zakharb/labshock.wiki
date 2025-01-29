@@ -184,6 +184,10 @@ docker-compose up
 
 ---
 
+## Cleanup Labshock
+
+1. Remove containers, images, volumes
+
 Next Steps: Start configuring your lab! Visit the Labshock [Configuration Guide](#) to learn more.
 
 Happy testing with Labshock!
