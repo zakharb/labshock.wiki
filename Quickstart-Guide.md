@@ -186,37 +186,16 @@ docker-compose up
 
 ## Cleanup Labshock
 
-0. Stop all containers
+0. Stop all containers, remove images, volumes, etc
 ```
-docker stop $(docker ps -aq)
-```
-
-1. Remove all stopped containers
-```
-docker rm $(docker ps -aq)
-```
-
-2. Removes all unused images
-```
-docker image prune -a
-```
-
-3. Remove all unused volumes
-```
-docker volume prune
-```
-
-4. Remove all unused networks
-```
-docker network prune
-```
-
-5. Prune system
-```
+docker stop $(docker ps -aq) # Stop all containers
+docker rm $(docker ps -aq)   # Remove all stopped containers
+docker image prune -a  # Removes all unused images
+docker volume prune  # Remove all unused volumes
+docker network prune  # Remove all unused networks
 docker system prune -a --volumes
 docker system df
 ```
-
 
 Next Steps: Start configuring your lab! Visit the Labshock [Configuration Guide](#) to learn more.
 
