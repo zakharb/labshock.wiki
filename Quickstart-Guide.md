@@ -191,10 +191,11 @@ docker-compose up
 docker stop $(docker ps -aq) # Stop all containers
 docker rm $(docker ps -aq)   # Remove all stopped containers
 docker image prune -a  # Removes all unused images
-docker volume prune  # Remove all unused volumes
+docker volume rm $(docker volume ls -q)
 docker network prune  # Remove all unused networks
 docker system prune -a --volumes
 docker system df
+
 ```
 
 Next Steps: Start configuring your lab! Visit the Labshock [Configuration Guide](#) to learn more.
