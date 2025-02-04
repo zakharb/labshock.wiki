@@ -25,11 +25,6 @@ This wiki provides detailed guides and documentation to help you:
 ## Key Resources
 
 - **Getting Started**: [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
-- **Lab Configuration**: [Lab Setup Documentation](#)
-- **Lab Services**: [Advanced Services Setup](#)
-- **Attack Scenarios**: [Simulation Guides](#)
-- **Community**: [Join the Discussion on Discord](#)
-- **Contributing**: [How to Contribute to Labshock](#)
 
 
 ## Join the Community
