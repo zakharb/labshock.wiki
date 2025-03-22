@@ -24,7 +24,6 @@ Before installing Labshock, ensure you have the following:
    - HDD 10 GB
    - A stable internet connection.
 
----
 
 <br><br>
 ## 🟨 Install Docker
@@ -132,6 +131,7 @@ export PATH=$PATH:/usr/local/bin
 ```
 4. Use `podman` command instead of `docker`
 
+
 <br><br>
 ## 🟨 Install Git
 
@@ -143,6 +143,7 @@ sudo apt install git-all
 ```
 
 3. Download from [website](https://git-scm.com/download/win) and click install on Windows
+
 
 <br><br>
 ## 🟨 Install Labshock
@@ -165,6 +166,7 @@ docker-compose build
 docker-compose up
 ```
 
+
 <br><br>
 ## 🟨 Update Labshock
 
@@ -185,7 +187,6 @@ docker-compose build
 docker-compose up
 ```
 
----
 
 <br><br>
 ## 🟨 Cleanup Labshock
