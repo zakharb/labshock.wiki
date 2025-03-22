@@ -2,6 +2,7 @@
 This guide explains how to configure Labshock services, network settings, and volumes.  
 And ho to manage services using docker commands.  
 
+<br><br>
 ## 🟨 Networks Configuration
 Labshock uses two bridge networks:
 
@@ -25,6 +26,7 @@ networks:
         - subnet: 192.168.3.0/24
 ```
 
+<br><br>
 ## 🟨 Services Configuration
 ### 🔶 Router
 Routes traffic between `l2_network` and `l3_network`.
@@ -143,6 +145,7 @@ Runs on `l3_network`, listens on ports `2443` and `8766`.
       - "8766:8766"
 ```
 
+<br><br>
 ## 🟨 Volumes Configuration
 Volumes store persistent data for SCADA, PLC, and EWS.
 To change storage locations, modify the `volumes` mapping.
