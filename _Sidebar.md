@@ -12,3 +12,8 @@
 - [Install Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#Install-Labshock)
 - [Update Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#Update-Labshock)
 - [Cleanup Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#Cleanup-Labshock)
+
+# 🟨 [Configuration Guide](https://github.com/zakharb/labshock/wiki/Configuration-Guide)
+- [Network](https://github.com/zakharb/labshock/wiki/Configuration-Guide#network-configuration)
+- [Services](https://github.com/zakharb/labshock/wiki/Configuration-Guide#services)
+- [Volumes](https://github.com/zakharb/labshock/wiki/Configuration-Guide#volumes)
