@@ -11,6 +11,7 @@ These labs are used for :
 - us it in a safe, controlled environment
 
 
+<br><br>
 ## 🟨 What You’ll Find Here
 
 This wiki provides detailed guides and documentation to help you:
@@ -21,13 +22,13 @@ This wiki provides detailed guides and documentation to help you:
 4. **Develop and Test SIEM Rules:** Use Labshock to create and validate OT SIEM rules and detection techniques.
 5. **Expand Your Lab:** Instructions for adding advanced services like Engineering Workstations, Penetration Testing Stations, and more.
 
-
+<br><br>
 ## 🟨 Key Resources
 
 - **Getting Started**: [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
 - **Configuration Guide**: [Configuration Guide](https://github.com/zakharb/labshock/wiki/Configuration-Guide)
 
-
+<br><br>
 ## 🟨 Join the Community
 
 Stay connected with the Labshock community to share insights, ask questions, and collaborate:
@@ -37,7 +38,7 @@ Stay connected with the Labshock community to share insights, ask questions, and
 - [GitHub Repository](https://github.com/zakharb/labshock)
 - [LinkedIn Updates](https://www.linkedin.com/in/zakharb/)
 
-
+<br><br>
 ## 🟨 Support and Feedback
 
 Have questions or need support? Visit our [Discord Server](https://discord.gg/bpmaQFfW76) or open an issue on [GitHub](https://github.com/zakharb/labshock/issues).
