@@ -1,11 +1,11 @@
-# [Home](https://github.com/zakharb/labshock/wiki#welcome-to-labshock-wiki)
+# 🟨 [Home](https://github.com/zakharb/labshock/wiki#welcome-to-labshock-wiki)
 - [Welcome to Labshock Wiki](https://github.com/zakharb/labshock/wiki#welcome-to-labshock-wiki)
 - [What You’ll Find Here](https://github.com/zakharb/labshock/wiki#what-youll-find-here)
 - [Key Resources](https://github.com/zakharb/labshock/wiki#what-youll-find-here)
 - [Join the Community](https://github.com/zakharb/labshock/wiki#what-youll-find-here)
 - [Support and Feedback](https://github.com/zakharb/labshock/wiki#what-youll-find-here)
 
-# [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
+# 🟨 [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
 - [Prerequisites](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#prerequisites)
 - [Install Docker](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#Install-Docker)
 - [Install Git](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#Install-Git)
