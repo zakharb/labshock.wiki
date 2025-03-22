@@ -1,5 +1,4 @@
 # 🟡 [Home](https://github.com/zakharb/labshock/wiki#welcome-to-labshock-wiki)
-- [Welcome to Labshock Wiki](https://github.com/zakharb/labshock/wiki#welcome-to-labshock-wiki)
 - [What You’ll Find Here](https://github.com/zakharb/labshock/wiki#what-youll-find-here)
 - [Key Resources](https://github.com/zakharb/labshock/wiki#what-youll-find-here)
 - [Join the Community](https://github.com/zakharb/labshock/wiki#what-youll-find-here)
