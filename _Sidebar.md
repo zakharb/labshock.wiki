@@ -14,5 +14,6 @@
 
 # 🟡 [Configuration Guide](https://github.com/zakharb/labshock/wiki/Configuration-guide)
 - [Network](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-network-configuration)
-- [Services](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-services)
-- [Volumes](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-volumes)
+- [Services](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-services-configuration)
+- [Volumes](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-volumes-configuration)
+- [Commands](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-commands)
