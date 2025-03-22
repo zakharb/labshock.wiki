@@ -1,6 +1,7 @@
 Welcome to the Labshock installation guide! 
 
 Follow these steps to get your virtual ICS lab up and running.
+
 <br><br>
 ## 🟨 Prerequisites
 
@@ -24,6 +25,7 @@ Before installing Labshock, ensure you have the following:
    - A stable internet connection.
 
 ---
+
 <br><br>
 ## 🟨 Install Docker
 
@@ -129,6 +131,7 @@ echo $PATH
 export PATH=$PATH:/usr/local/bin
 ```
 4. Use `podman` command instead of `docker`
+
 <br><br>
 ## 🟨 Install Git
 
@@ -140,6 +143,7 @@ sudo apt install git-all
 ```
 
 3. Download from [website](https://git-scm.com/download/win) and click install on Windows
+
 <br><br>
 ## 🟨 Install Labshock
 
@@ -160,6 +164,7 @@ docker-compose build
 ```bash
 docker-compose up
 ```
+
 <br><br>
 ## 🟨 Update Labshock
 
@@ -181,6 +186,7 @@ docker-compose up
 ```
 
 ---
+
 <br><br>
 ## 🟨 Cleanup Labshock
 
