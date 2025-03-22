@@ -1,9 +1,8 @@
-# Labshock Configuration Guide
 
-## 🟨 Docker Compose Overview
 This guide explains how to configure Labshock services, network settings, and volumes.
+And ho to manage services using docker commands.
 
-## 🔶 Networks Configuration
+## 🟨 Networks Configuration
 Labshock uses two bridge networks:
 
 - `l2_network` (192.168.2.0/24) for Level 2 devices like PLCs.
