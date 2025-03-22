@@ -156,7 +156,19 @@ volumes:
 ```
 
 ## 🟨 Commands
-Full docs can be found here: [docker-compose docs](https://docs.docker.com/reference/cli/docker/compose/). 
+Docker docs can be found here: [docker docs](https://docs.docker.com/reference/cli/docker/compose/)  
+Docker-compose docs can be found here: [docker-compose docs](https://docs.docker.com/reference/cli/docker/)  
+
+
+Check which services are running:
+```sh
+docker ps -a
+```
+
+Check statistics:
+```sh
+docker stats
+```
 
 Deploy Labshock using:
 ```sh
