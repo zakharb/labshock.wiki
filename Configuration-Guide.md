@@ -1,6 +1,6 @@
 
-This guide explains how to configure Labshock services, network settings, and volumes.
-And ho to manage services using docker commands.
+This guide explains how to configure Labshock services, network settings, and volumes.  
+And ho to manage services using docker commands.  
 
 ## 🟨 Networks Configuration
 Labshock uses two bridge networks:
