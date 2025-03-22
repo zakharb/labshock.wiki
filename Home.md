@@ -1,6 +1,6 @@
-## Welcome to Labshock Wiki
+Welcome to Labshock Wiki
 
-Labshock is an project designed to help individuals and organizations set up virtual ICS (Industrial Control System) labs. 
+Labshock is an project designed to help individuals and organizations set up virtual OT (Operational Technology) Lab to learn ICS (Industrial Control System) networks. 
 
 These labs are used for :
 - learning PLC 
@@ -11,7 +11,7 @@ These labs are used for :
 - us it in a safe, controlled environment
 
 
-## What You’ll Find Here
+## 🟨 What You’ll Find Here
 
 This wiki provides detailed guides and documentation to help you:
 
@@ -22,21 +22,23 @@ This wiki provides detailed guides and documentation to help you:
 5. **Expand Your Lab:** Instructions for adding advanced services like Engineering Workstations, Penetration Testing Stations, and more.
 
 
-## Key Resources
+## 🟨 Key Resources
 
 - **Getting Started**: [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
+- **Configuration Guide**: [Configuration Guide](https://github.com/zakharb/labshock/wiki/Configuration-Guide)
 
 
-## Join the Community
+## 🟨 Join the Community
 
 Stay connected with the Labshock community to share insights, ask questions, and collaborate:
 
-- **Discord Server**: [Join Now](https://discord.gg/bpmaQFfW76)
-- **GitHub Repository**: [Labshock on GitHub](https://github.com/zakharb/labshock)
-- **LinkedIn Updates**: [Follow Labshock](https://www.linkedin.com/in/zakharb/)
+- [Labshock Website](https://labshock.github.io)
+- [Discord Server](https://discord.gg/bpmaQFfW76)
+- [GitHub Repository](https://github.com/zakharb/labshock)
+- [LinkedIn Updates](https://www.linkedin.com/in/zakharb/)
 
 
-## Support and Feedback
+## 🟨 Support and Feedback
 
 Have questions or need support? Visit our [Discord Server](https://discord.gg/bpmaQFfW76) or open an issue on [GitHub](https://github.com/zakharb/labshock/issues).
 
