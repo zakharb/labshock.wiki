@@ -155,7 +155,8 @@ volumes:
   ews-data:
 ```
 
-## 🟨 Running Labshock
+## 🟨 Commands
+Full docs can be found here: [docker-compose docs](https://docs.docker.com/reference/cli/docker/compose/)
 Deploy Labshock using:
 ```sh
 docker-compose up -d
@@ -167,6 +168,10 @@ docker-compose down
 To restart a specific service:
 ```sh
 docker-compose restart <service_name>
+```
+To run bash inside container:
+```sh
+docker-compose exec -it <service_name> /bin/bash
 ```
 
 Modify `docker-compose.yml` as needed and restart services for changes to take effect.  
