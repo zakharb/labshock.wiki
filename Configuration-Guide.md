@@ -156,7 +156,8 @@ volumes:
 ```
 
 ## 🟨 Commands
-Full docs can be found here: [docker-compose docs](https://docs.docker.com/reference/cli/docker/compose/)
+Full docs can be found here: [docker-compose docs](https://docs.docker.com/reference/cli/docker/compose/). 
+
 Deploy Labshock using:
 ```sh
 docker-compose up -d
