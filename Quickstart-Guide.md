@@ -3,7 +3,7 @@ Welcome to the Labshock installation guide!
 Follow these steps to get your virtual ICS lab up and running.
 
 
-## Prerequisites
+## 🟨 Prerequisites
 
 Before installing Labshock, ensure you have the following:
 
@@ -26,9 +26,9 @@ Before installing Labshock, ensure you have the following:
 
 ---
 
-## Install Docker
+## 🟨 Install Docker
 
-### Install Docker on Debian
+### 🔶 Install Docker on Debian
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
 
@@ -59,7 +59,7 @@ sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
 ```
 
-### Install Docker on Ubuntu
+### 🔶 Install Docker on Ubuntu
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/ubuntu/)
 
@@ -90,7 +90,7 @@ sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
 ```
 
-### Linux run & check docker
+### 🔶 Linux run & check docker
 1. To run Docker without root privileges
 ```bash
 sudo groupadd docker
@@ -103,7 +103,7 @@ newgrp docker
 docker run hello-world
 ```
 
-### Install Docker on Windows
+### 🔶 Install Docker on Windows
 
 0. If you are using VMs: enable "Virtualize intel VT-x/EPT or AMD-V/RVI" or "Nested VT-x/AMD-V" or similar options
 1. [System requirements](https://docs.docker.com/desktop/setup/install/windows-install/#system-requirements)
@@ -117,7 +117,7 @@ WSL version 1.1.3.0 or later.
 8. When the installation is successful, select Close to complete the installation process.
 9. Start Docker Desktop
 
-### Install Podman on MacOS
+### 🔶 Install Docker on MacOS using Podman
 0. `Podman` Desktop application version : v1.15.0
 1. Install `Compose` extension by going to settings and then resources in Podman Desktop application : v2.32.4 
 2. Verify Compose version with command:
@@ -132,7 +132,7 @@ export PATH=$PATH:/usr/local/bin
 4. Use `podman` command instead of `docker`
 
 
-## Install Git
+## 🟨 Install Git
 
 1. Check Official installation [Guides](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
@@ -144,7 +144,7 @@ sudo apt install git-all
 3. Download from [website](https://git-scm.com/download/win) and click install on Windows
 
 
-## Install Labshock
+## 🟨 Install Labshock
 
 1. Open your terminal (Linux/Mac) or Command Prompt (Windows)
 
@@ -164,7 +164,7 @@ docker-compose build
 docker-compose up
 ```
 
-## Update Labshock
+## 🟨 Update Labshock
 
 1. Navigate to folder where Labshock located
 
@@ -174,6 +174,7 @@ docker-compose up
 ```bash
 git pull
 cd labshock
+docker-compose down -v
 docker-compose build
 ```
 
@@ -184,7 +185,7 @@ docker-compose up
 
 ---
 
-## Cleanup Labshock
+## 🟨 Cleanup Labshock
 
 0. Stop all containers, remove images, volumes, etc
 ```
