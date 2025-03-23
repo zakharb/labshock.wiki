@@ -17,3 +17,6 @@
 - [Services](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-services-configuration)
 - [Volumes](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-volumes-configuration)
 - [Commands](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-commands)
+
+# 🟡 [PLC Service](https://github.com/zakharb/labshock/wiki/PLC-service)
+- [Open PLC](https://github.com/zakharb/labshock/wiki/Plc-Service#-open-plc)
