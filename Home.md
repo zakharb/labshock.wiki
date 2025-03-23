@@ -27,6 +27,7 @@ This wiki provides detailed guides and documentation to help you:
 
 - **Getting Started**: [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
 - **Configuration Guide**: [Configuration Guide](https://github.com/zakharb/labshock/wiki/Configuration-Guide)
+- **PLC Service**: [PLC Service](https://github.com/zakharb/labshock/wiki/PLC-Service)
 
 <br><br>
 ## 🟨 Join the Community
