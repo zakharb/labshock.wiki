@@ -1,4 +1,3 @@
-# PLC Service
 Labshock provides multiple **PLC services** to simulate, test, and analyze Programmable Logic Controllers (PLCs) in an OT environment. These services support industrial automation, cybersecurity research, and integration with monitoring tools like SIEM and IDS.  
 
 PLC services in Labshock allow users to:  
