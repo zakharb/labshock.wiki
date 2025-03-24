@@ -22,7 +22,7 @@
 - [OpenPLC](https://github.com/zakharb/labshock/wiki/Plc-Service#-openplc)
 
 # 🟡 [SCADA Service](https://github.com/zakharb/labshock/wiki/SCADA-service)
-- [Fuxa](https://github.com/zakharb/labshock/wiki/SCADA-Service#-fuxa)
+- [Fuxa SCADA](https://github.com/zakharb/labshock/wiki/SCADA-Service#-fuxa-scada)
 
 # 🟡 [EWS Service](https://github.com/zakharb/labshock/wiki/EWS-service)
 - [Default EWS](https://github.com/zakharb/labshock/wiki/EWS-Service#-default-ews)
