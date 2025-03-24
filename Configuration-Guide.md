@@ -1,6 +1,6 @@
 
 This guide explains how to configure Labshock services, network settings, and volumes.  
-And ho to manage services using docker commands.  
+And how to manage services using docker commands.  
 
 <br><br>
 ## 🟨 Networks Configuration
