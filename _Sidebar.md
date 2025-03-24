@@ -19,7 +19,7 @@
 - [Commands](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-commands)
 
 # 🟡 [PLC Service](https://github.com/zakharb/labshock/wiki/PLC-service)
-- [OpenPLC](https://github.com/zakharb/labshock/wiki/Plc-Service#-open-plc)
+- [OpenPLC](https://github.com/zakharb/labshock/wiki/Plc-Service#-openplc)
 
 # 🟡 [SCADA Service](https://github.com/zakharb/labshock/wiki/SCADA-service)
 - [Fuxa](https://github.com/zakharb/labshock/wiki/SCADA-Service#-fuxa)
