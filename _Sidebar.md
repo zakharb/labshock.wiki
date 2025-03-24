@@ -33,7 +33,7 @@
 
 # 🟡 [IDS Service](https://github.com/zakharb/labshock/wiki/IDS-service)
 - [Network Swiftness](https://github.com/zakharb/labshock/wiki/IDS-Service#-network-swiftness)
-- [Zeek](https://github.com/zakharb/labshock/wiki/IDS-Service#-Zeek)
+- [Zeek IDS](https://github.com/zakharb/labshock/wiki/IDS-Service#-Zeek-IDS)
 
 # 🟡 [Collector Service](https://github.com/zakharb/labshock/wiki/Collector-service)
 - [Tidal Collector](https://github.com/zakharb/labshock/wiki/Collector-Service#-tidal-collector)
