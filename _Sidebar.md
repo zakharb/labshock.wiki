@@ -19,4 +19,21 @@
 - [Commands](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-commands)
 
 # 🟡 [PLC Service](https://github.com/zakharb/labshock/wiki/PLC-service)
-- [Open PLC](https://github.com/zakharb/labshock/wiki/Plc-Service#-open-plc)
+- [OpenPLC](https://github.com/zakharb/labshock/wiki/Plc-Service#-open-plc)
+
+# 🟡 [SCADA Service](https://github.com/zakharb/labshock/wiki/SCADA-service)
+- [Fuxa](https://github.com/zakharb/labshock/wiki/SCADA-Service#-fuxa)
+
+# 🟡 [EWS Service](https://github.com/zakharb/labshock/wiki/EWS-service)
+- [Default EWS](https://github.com/zakharb/labshock/wiki/EWS-Service#-default-ews)
+- [Windows EWS](https://github.com/zakharb/labshock/wiki/EWS-Service#-windows-ews)
+
+# 🟡 [Pentest Service](https://github.com/zakharb/labshock/wiki/Pentest-service)
+- [Pentest Station](https://github.com/zakharb/labshock/wiki/Pentest-Service#-pentest-station)
+
+# 🟡 [IDS Service](https://github.com/zakharb/labshock/wiki/IDS-service)
+- [Network Swiftness](https://github.com/zakharb/labshock/wiki/IDS-Service#-network-swiftness)
+- [Zeek](https://github.com/zakharb/labshock/wiki/IDS-Service#-Zeek)
+
+# 🟡 [Collector Service](https://github.com/zakharb/labshock/wiki/Collector-service)
+- [Tidal Collector](https://github.com/zakharb/labshock/wiki/Collector-Service#-tidal-collector)
