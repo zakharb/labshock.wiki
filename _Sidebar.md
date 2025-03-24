@@ -29,7 +29,7 @@
 - [Windows EWS](https://github.com/zakharb/labshock/wiki/EWS-Service#-windows-ews)
 
 # 🟡 [Pentest Service](https://github.com/zakharb/labshock/wiki/Pentest-service)
-- [Pentest Station](https://github.com/zakharb/labshock/wiki/Pentest-Service#-pentest-station)
+- [Default Pentest](https://github.com/zakharb/labshock/wiki/Pentest-Service#default--pentest-station)
 
 # 🟡 [IDS Service](https://github.com/zakharb/labshock/wiki/IDS-service)
 - [Network Swiftness](https://github.com/zakharb/labshock/wiki/IDS-Service#-network-swiftness)
