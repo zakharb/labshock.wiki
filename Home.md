@@ -28,6 +28,12 @@ This wiki provides detailed guides and documentation to help you:
 - **Getting Started**: [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
 - **Configuration Guide**: [Configuration Guide](https://github.com/zakharb/labshock/wiki/Configuration-Guide)
 - **PLC Service**: [PLC Service](https://github.com/zakharb/labshock/wiki/PLC-Service)
+- **SCADA Service**: [SCADA Service](https://github.com/zakharb/labshock/wiki/SCADA-Service)
+- **EWS Service**: [EWS Service](https://github.com/zakharb/labshock/wiki/EWS-service)
+- **Pentest Service**: [Pentest Service](https://github.com/zakharb/labshock/wiki/Pentest-service)
+- **IDS Service**: [IDS Service](https://github.com/zakharb/labshock/wiki/IDS-service)
+- **Collector Service**: [Collector Service](https://github.com/zakharb/labshock/wiki/Collector-service)
+
 
 <br><br>
 ## 🟨 Join the Community
