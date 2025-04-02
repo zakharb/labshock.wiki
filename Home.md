@@ -27,6 +27,7 @@ This wiki provides detailed guides and documentation to help you:
 
 - [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
 - [Configuration Guide](https://github.com/zakharb/labshock/wiki/Configuration-Guide)
+- [Portal Service](https://github.com/zakharb/labshock/wiki/Portal-Service)
 - [PLC Service](https://github.com/zakharb/labshock/wiki/PLC-Service)
 - [SCADA Service](https://github.com/zakharb/labshock/wiki/SCADA-Service)
 - [EWS Service](https://github.com/zakharb/labshock/wiki/EWS-service)
@@ -47,6 +48,10 @@ Stay connected with the Labshock community to share insights, ask questions, and
 
 <br><br>
 ## 🟨 Support and Feedback
+
+
+❤️ If you install Labshock, consider support the work ❤️   
+[![Buy me a kofi](https://shields.io/badge/kofi-Buy_a_coffee-ff5f5f?logo=ko-fi&style=for-the-badgeKofi)](https://ko-fi.com/zakharbernhardt)
 
 Have questions or need support? Visit our [Discord Server](https://discord.gg/bpmaQFfW76) or open an issue on [GitHub](https://github.com/zakharb/labshock/issues).
 
