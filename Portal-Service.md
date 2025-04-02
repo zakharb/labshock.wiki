@@ -1,0 +1,42 @@
+Labshock Portal serves as the central hub for accessing all Labshock services, documentation, and resources. It streamlines navigation between different tools, ensuring users can efficiently find the information and services they need.
+
+<br><br>
+## 🟨 Portal Page  
+
+The Portal simplifies interaction with Labshock’s ecosystem, making it easier for users to explore, deploy, and manage services within the platform.
+
+Features:
+
+- Unified Access: Provides a single point of entry for all Labshock services.
+
+- Documentation Links: Direct access to technical guides, setup instructions, and API references.
+
+- Community & Support: Links to discussion forums, support channels, and knowledge bases.
+
+- Service Integration: Connects users with Labshock tools such as Network Swiftness, Tidal Collector, and Pentest Fury.
+
+
+### 🔶 Portal  
+
+The documentation page contains links to all services: 
+
+- Portal Web Interface: [https://localhost](https://localhost)  
+
+<img width="70%" src="" />
+
+### 🔶 Docs  
+
+The documentation section provides resources for setting up, configuring, and using various Labshock services. It includes:
+
+- A Quickstart Guide for setting up a virtual ICS lab.
+
+- A Configuration Guide explaining how to configure Labshock services.
+
+- Detailed guides for individual services, including PLC, SCADA, EWS, Pentest, IDS, and Collector.
+
+- Links to the Labshock Wiki for in-depth documentation.
+
+- References for API usage, troubleshooting, and best practices.
+
+<img width="70%" src="" />
+
