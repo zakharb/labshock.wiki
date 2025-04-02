@@ -22,7 +22,8 @@ The documentation page contains links to all services:
 
 - Portal Web Interface: [https://localhost](https://localhost)  
 
-<img width="70%" src="" />
+<img width="70%" src="https://github.com/user-attachments/assets/b6aa8648-885e-45dd-a8b5-de7ddda22ff3" />
+
 
 ### 🔶 Docs  
 
@@ -38,5 +39,5 @@ The documentation section provides resources for setting up, configuring, and us
 
 - References for API usage, troubleshooting, and best practices.
 
-<img width="70%" src="" />
+<img width="70%" src="https://github.com/user-attachments/assets/d38ebc14-83db-492a-a593-54a4e056e993" />
 
