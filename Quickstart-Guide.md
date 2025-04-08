@@ -115,7 +115,8 @@ WSL version 1.1.3.0 or later.
 6. If your system only supports one of the two options, you won't be able to select which backend to use.
 7. Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
 8. When the installation is successful, select Close to complete the installation process.
-9. Start Docker Desktop
+9. Enable Host network in settings!
+10. Start Docker Desktop
 
 ### 🔶 Install Docker on MacOS using Podman
 0. `Podman` Desktop application version : v1.15.0
