@@ -28,7 +28,14 @@ Before installing Labshock, ensure you have the following:
 <br><br>
 ## 🟨 Install Docker
 
+All main Distribution are supported: Windows, Linux, Mac.  
+Also Labshock is working under ARM architecture
+
+<br>
+
 ### 🔶 Install Docker on Debian
+
+0. How to install Video: https://youtu.be/CGpizCGcHBc
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
 
@@ -59,7 +66,11 @@ sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
 ```
 
+<br>
+
 ### 🔶 Install Docker on Ubuntu
+
+0. How to install Video: https://youtu.be/CGpizCGcHBc
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/ubuntu/)
 
@@ -90,6 +101,8 @@ sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
 ```
 
+<br>
+
 ### 🔶 Linux run & check docker
 1. To run Docker without root privileges
 ```bash
@@ -103,23 +116,30 @@ newgrp docker
 docker run hello-world
 ```
 
-### 🔶 Install Docker on Windows
+<br>
 
-0. If you are using VMs: enable "Virtualize intel VT-x/EPT or AMD-V/RVI" or "Nested VT-x/AMD-V" or similar options
-1. [System requirements](https://docs.docker.com/desktop/setup/install/windows-install/#system-requirements)
+### 🔶 Install Docker on Windows  
+> For working Network Swiftness required version > 4.34!
+
+0. How to install Video: https://youtu.be/7PkIeSX6q6g  
+1. If you are using VMs: enable "Virtualize intel VT-x/EPT or AMD-V/RVI" or "Nested VT-x/AMD-V" or similar options  
+2. [System requirements](https://docs.docker.com/desktop/setup/install/windows-install/#system-requirements)
 WSL version 1.1.3.0 or later.
-2. Turn on the WSL 2 feature: refer to the [Microsoft documentation](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
-3. Download the [installer](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=docs-driven-download-win-amd64) or from the [release notes](https://docs.docker.com/desktop/release-notes/)
-4. Double-click `Docker Desktop Installer.exe` to run the installer.
-5. When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected.
-6. If your system only supports one of the two options, you won't be able to select which backend to use.
-7. Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
-8. When the installation is successful, select Close to complete the installation process.
-9. Enable Host network in settings!
-10. Start Docker Desktop
+3. Turn on the WSL 2 feature: refer to the [Microsoft documentation](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+4. Download the [installer](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=docs-driven-download-win-amd64) or from the [release notes](https://docs.docker.com/desktop/release-notes/)
+5. Double-click `Docker Desktop Installer.exe` to run the installer.
+6. When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected.
+7. If your system only supports one of the two options, you won't be able to select which backend to use.
+8. Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
+9. When the installation is successful, select Close to complete the installation process.
+10. Enable Host network in settings!
+11. Start Docker Desktop
 
-### 🔶 Install Docker on MacOS using Podman
-0. `Podman` Desktop application version : v1.15.0
+<br>
+
+### 🔶 Install Docker on MacOS
+> use Podman Desktop application version > 1.15.0
+
 1. Install `Compose` extension by going to settings and then resources in Podman Desktop application : v2.32.4 
 2. Verify Compose version with command:
 ```bash
