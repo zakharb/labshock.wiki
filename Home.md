@@ -42,6 +42,7 @@ This wiki provides detailed guides and documentation to help you:
 Stay connected with the Labshock community to share insights, ask questions, and collaborate:
 
 - [Labshock Website](https://labshock.github.io)
+- [Youtube Channel](https://www.youtube.com/playlist?list=PLC93sRj_3EZ2Ydl1t5Kr6p4klYDLDEQUF)
 - [Discord Server](https://discord.gg/bpmaQFfW76)
 - [GitHub Repository](https://github.com/zakharb/labshock)
 - [LinkedIn Updates](https://www.linkedin.com/in/zakharb/)
