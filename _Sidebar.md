@@ -19,7 +19,7 @@
 - [Commands](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-commands)
 
 # 🟡 [Portal Service](https://github.com/zakharb/labshock/wiki/Portal-service)
-- [Portal](https://github.com/zakharb/labshock/wiki/Plc-Service#-portal)
+- [Portal](https://github.com/zakharb/labshock/wiki/Portal-Service)
 
 # 🟡 [PLC Service](https://github.com/zakharb/labshock/wiki/PLC-service)
 - [OpenPLC](https://github.com/zakharb/labshock/wiki/Plc-Service#-openplc)
