@@ -3,32 +3,13 @@ Welcome to the Labshock installation guide!
 Follow these steps to get your virtual ICS lab up and running.
 
 <br><br>
-## 🟨 Prerequisites
-
-Before installing Labshock, ensure you have the following:
-
-1. **Operating System**:
-- Linux: Debian Bookworm 12
-- Linux: Ubuntu 24.04
-- Windows: 10/11
-- MacOS v15
-   
-2. **Docker**:
-- Linux: Docker Engine
-- Windows: Docker Desktop
-
-3. **Git (optional)**
-
-4. **Minimum System Requirements**:
-   - RAM 2 GB
-   - HDD 10 GB
-   - A stable internet connection.
-
-
-<br><br>
 ## 🟨 Install Docker
 
-All main Distribution are supported: Windows, Linux, Mac.  
+All main Distribution are supported: 
+- Linux: Debian 12 / Ubuntu 24
+- Windows: 10/11
+- MacOS v15
+
 Also Labshock is working under ARM architecture
 
 <br>
@@ -39,13 +20,11 @@ Also Labshock is working under ARM architecture
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
 
-2. Uninstall old versions
+2. Run in terminal
 ```bash
+# Uninstall old versions
 for pkg in docker.io docker-doc docker-compose podman-docker containerd runc; do sudo apt-get remove $pkg; done
-```
 
-3. Set up Docker's apt repository
-```bash
 # Add Docker's official GPG key:
 sudo apt-get update
 sudo apt-get install ca-certificates curl
@@ -59,11 +38,14 @@ echo \
   $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 sudo apt-get update
-```
 
-4. Install the Docker packages
-```bash
+# Install the Docker packages
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
+
+# To run Docker without root privileges
+sudo groupadd docker
+sudo usermod -aG docker $USER
+newgrp docker
 ```
 
 <br>
@@ -74,13 +56,11 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 
 1. Check Official installation [Guides](https://docs.docker.com/engine/install/ubuntu/)
 
-2. Uninstall old versions
+2. Run in terminal 
 ```bash
+# Uninstall old versions
 for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
-```
 
-3. Set up Docker's apt repository
-```bash
 # Add Docker's official GPG key:
 sudo apt-get update
 sudo apt-get install ca-certificates curl
@@ -94,26 +74,14 @@ echo \
   $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 sudo apt-get update
-```
 
-4. Install the Docker packages
-```bash
+# Install the Docker packages
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
-```
 
-<br>
-
-### 🔶 Linux run & check docker
-1. To run Docker without root privileges
-```bash
+# To run Docker without root privileges
 sudo groupadd docker
 sudo usermod -aG docker $USER
 newgrp docker
-```
-
-2. Verify that the installation is successful by running the hello-world image
-```bash
-docker run hello-world
 ```
 
 <br>
@@ -169,17 +137,14 @@ sudo apt install git-all
 
 2. Run the following command:
 ```bash
+# Clone repo
 git clone https://github.com/zakharb/labshock.git
 cd labshock/labshock
-```
 
-3. Build Labshock
-```bash
+# Build Labshock
 docker-compose build
-```
 
-4. Run Labshock
-```bash
+# Run Labshock
 docker-compose up
 ```
 
@@ -193,14 +158,13 @@ docker-compose up
 
 3. Run update commands
 ```bash
+# Pull and build
 git pull
 cd labshock
 docker-compose down -v
 docker-compose build
-```
 
-5. Run Labshock
-```bash
+# Run Labshock
 docker-compose up
 ```
 
