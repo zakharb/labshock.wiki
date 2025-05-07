@@ -138,19 +138,14 @@ WSL version 1.1.3.0 or later.
 <br>
 
 ### 🔶 Install Docker on MacOS
-> use Podman Desktop application version > 1.15.0
 
-1. Install `Compose` extension by going to settings and then resources in Podman Desktop application : v2.32.4 
-2. Verify Compose version with command:
-```bash
-podman compose version
-```
-3. Add path, if its not already there with this command:
-```bash
-echo $PATH
-export PATH=$PATH:/usr/local/bin
-```
-4. Use `podman` command instead of `docker`
+0. How to install Video: https://youtu.be/7PkIeSX6q6g
+1. Download the Docker Desktop [Image](https://docs.docker.com/get-started/introduction/get-docker-desktop/)
+2. Open Image
+3. Drag and Drop to Applications
+4. Open Docker
+5. Accept License
+6. Use Recommended settings and finish installation.
 
 
 <br><br>
