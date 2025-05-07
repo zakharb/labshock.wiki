@@ -146,6 +146,7 @@ WSL version 1.1.3.0 or later.
 4. Open Docker
 5. Accept License
 6. Use Recommended settings and finish installation.
+7. Enable Host network in settings!
 
 
 <br><br>
