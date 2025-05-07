@@ -120,22 +120,14 @@ WSL version 1.1.3.0 or later.
 <br><br>
 ## 🟨 Install Git
 
-1. Check Official installation [Guides](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-
-2. Use apt to install on Linux
-```bash
-sudo apt install git-all
-```
-
-3. Download from [website](https://git-scm.com/download/win) and click install on Windows
+Check Official installation [Guides](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 
 <br><br>
 ## 🟨 Install Labshock
 
-1. Open your terminal (Linux/Mac) or Command Prompt (Windows)
+Open your terminal and run:
 
-2. Run the following command:
 ```bash
 # Clone repo
 git clone https://github.com/zakharb/labshock.git
@@ -152,11 +144,8 @@ docker-compose up
 <br><br>
 ## 🟨 Update Labshock
 
-1. Navigate to folder where Labshock located
+Open your terminal and navigate to folder where Labshock located and run:
 
-2. Open your terminal (Linux/Mac) or Command Prompt (Windows, Shift + Right Click -> Run cmd)
-
-3. Run update commands
 ```bash
 # Pull and build
 git pull
@@ -172,7 +161,7 @@ docker-compose up
 <br><br>
 ## 🟨 Cleanup Labshock
 
-0. Stop all containers, remove images, volumes, etc
+Stop all containers, remove images, volumes, etc
 ```
 docker stop $(docker ps -aq) # Stop all containers
 docker rm $(docker ps -aq)   # Remove all stopped containers
@@ -181,7 +170,6 @@ docker volume rm $(docker volume ls -q)
 docker network prune  # Remove all unused networks
 docker system prune -a --volumes
 docker system df
-
 ```
 
 Next Steps: Start configuring your lab! Visit the Labshock [Configuration Guide](#) to learn more.
