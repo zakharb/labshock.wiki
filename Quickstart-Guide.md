@@ -1,120 +1,69 @@
-Welcome to the Labshock installation guide! 
+# Labshock Quickstart guide
 
 Follow these steps to get your virtual ICS lab up and running.
-
-<br><br>
-## 🟨 Install Docker
 
 All main Distribution are supported: 
 - Linux: Debian 12 / Ubuntu 24
 - Windows: 10/11
 - MacOS v15
 
-Also Labshock is working under ARM architecture
+Also Labshock is working under ARM architecture 😎
 
 <br>
 
-### 🔶 Install Docker on Debian
+## 🟨 Install Docker on Debian & Ubuntu
 
-0. How to install Video: https://youtu.be/CGpizCGcHBc
-
-1. Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
-
-2. Run in terminal
+- How to install Video: https://youtu.be/CGpizCGcHBc
+- Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
+- Run in terminal
 ```bash
-# Uninstall old versions
-for pkg in docker.io docker-doc docker-compose podman-docker containerd runc; do sudo apt-get remove $pkg; done
-
-# Add Docker's official GPG key:
+#!/bin/bash
+set -e
+# Uninstall old Docker versions
+for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do
+    sudo apt-get remove -y $pkg || true
+done
+# Prepare system for Docker repository
 sudo apt-get update
-sudo apt-get install ca-certificates curl
+sudo apt-get install -y ca-certificates curl gnupg lsb-release
+
+# Add Docker's official GPG key
 sudo install -m 0755 -d /etc/apt/keyrings
-sudo curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
+curl -fsSL https://download.docker.com/linux/$(. /etc/os-release && echo "$ID")/gpg | sudo tee /etc/apt/keyrings/docker.asc > /dev/null
 sudo chmod a+r /etc/apt/keyrings/docker.asc
 
-# Add the repository to Apt sources:
+# Add Docker repository
 echo \
-  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/$(. /etc/os-release && echo "$ID") \
   $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-sudo apt-get update
 
-# Install the Docker packages
-sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
+# Update and install Docker
+sudo apt-get update
+sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
 
 # To run Docker without root privileges
 sudo groupadd docker
 sudo usermod -aG docker $USER
 newgrp docker
+
+echo "✅ Docker installation completed."
+docker --version
 ```
 
 <br>
 
-### 🔶 Install Docker on Ubuntu
+## 🟨 Install Docker Desktop on MacOS & Windows
+> For full support required version > v4.34
 
-0. How to install Video: https://youtu.be/CGpizCGcHBc
+- How to install Video: https://youtu.be/7PkIeSX6q6g
+- Download the Docker Desktop [Image](https://docs.docker.com/get-started/introduction/get-docker-desktop/)
+- Open Installer
+- Follow instructions
+- Open Docker
+- ⚠️ Enable Host network in settings ⚠️
 
-1. Check Official installation [Guides](https://docs.docker.com/engine/install/ubuntu/)
-
-2. Run in terminal 
-```bash
-# Uninstall old versions
-for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
-
-# Add Docker's official GPG key:
-sudo apt-get update
-sudo apt-get install ca-certificates curl
-sudo install -m 0755 -d /etc/apt/keyrings
-sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
-sudo chmod a+r /etc/apt/keyrings/docker.asc
-
-# Add the repository to Apt sources:
-echo \
-  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
-  $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
-  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-sudo apt-get update
-
-# Install the Docker packages
-sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose
-
-# To run Docker without root privileges
-sudo groupadd docker
-sudo usermod -aG docker $USER
-newgrp docker
-```
-
-<br>
-
-### 🔶 Install Docker on Windows  
-> For working Network Swiftness required version > 4.34!
-
-0. How to install Video: https://youtu.be/7PkIeSX6q6g  
-1. If you are using VMs: enable "Virtualize intel VT-x/EPT or AMD-V/RVI" or "Nested VT-x/AMD-V" or similar options  
-2. [System requirements](https://docs.docker.com/desktop/setup/install/windows-install/#system-requirements)
-WSL version 1.1.3.0 or later.
-3. Turn on the WSL 2 feature: refer to the [Microsoft documentation](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
-4. Download the [installer](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=docs-driven-download-win-amd64) or from the [release notes](https://docs.docker.com/desktop/release-notes/)
-5. Double-click `Docker Desktop Installer.exe` to run the installer.
-6. When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected.
-7. If your system only supports one of the two options, you won't be able to select which backend to use.
-8. Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
-9. When the installation is successful, select Close to complete the installation process.
-10. Enable Host network in settings!
-11. Start Docker Desktop
-
-<br>
-
-### 🔶 Install Docker on MacOS
-
-0. How to install Video: https://youtu.be/7PkIeSX6q6g
-1. Download the Docker Desktop [Image](https://docs.docker.com/get-started/introduction/get-docker-desktop/)
-2. Open Image
-3. Drag and Drop to Applications
-4. Open Docker
-5. Accept License
-6. Use Recommended settings and finish installation.
-7. Enable Host network in settings!
+<img width="50%" alt="Screenshot 2025-05-08 at 9 42 19 AM" src="https://github.com/user-attachments/assets/03b37bb0-24a3-46a2-9ae9-2503fd151d33" />
 
 
 <br><br>
@@ -162,16 +111,19 @@ docker-compose up
 ## 🟨 Cleanup Labshock
 
 Stop all containers, remove images, volumes, etc
-```
-docker stop $(docker ps -aq) # Stop all containers
-docker rm $(docker ps -aq)   # Remove all stopped containers
-docker image prune -a  # Removes all unused images
+```bash
+# Stop all containers
+docker stop $(docker ps -aq)
+# Remove all stopped containers
+docker rm $(docker ps -aq)
+# Removes all unused images
+docker image prune -a  
+# Volumes & Network 
 docker volume rm $(docker volume ls -q)
-docker network prune  # Remove all unused networks
+docker network prune
+# Clean system
 docker system prune -a --volumes
 docker system df
 ```
 
-Next Steps: Start configuring your lab! Visit the Labshock [Configuration Guide](#) to learn more.
-
-Happy testing with Labshock!
+Next Steps: [Start configuring](https://github.com/zakharb/labshock/wiki/Configuration-guide) your lab!
