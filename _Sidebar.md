@@ -12,6 +12,10 @@
 - [Update Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-update-labshock)
 - [Cleanup Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-cleanup-labshock)
 
+# 🟡 [FAQ](https://github.com/zakharb/labshock/wiki/FAQ)
+- [General Questions](https://github.com/zakharb/labshock/wiki/FAQ#-general-questions)
+- [Troubleshooting](https://github.com/zakharb/labshock/wiki/FAQ#-troubleshooting)
+
 # 🟡 [Configuration Guide](https://github.com/zakharb/labshock/wiki/Configuration-guide)
 - [Network](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-network-configuration)
 - [Services](https://github.com/zakharb/labshock/wiki/Configuration-Guide#-services-configuration)
