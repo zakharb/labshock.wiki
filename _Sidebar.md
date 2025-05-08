@@ -5,8 +5,8 @@
 - [Support and Feedback](https://github.com/zakharb/labshock/wiki#-support-and-feedback)
 
 # 🟡 [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
-- [Prerequisites](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-prerequisites)
-- [Install Docker](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-docker)
+- [Install Debian & Ubuntu](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-docker-on-debian--ubuntu)
+- [Install MacOS & Windows](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-docker-desktop-on-macos--windows)
 - [Install Git](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-git)
 - [Install Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-labshock)
 - [Update Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-update-labshock)
