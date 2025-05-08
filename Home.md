@@ -48,11 +48,20 @@ Stay connected with the Labshock community to share insights, ask questions, and
 - [LinkedIn Updates](https://www.linkedin.com/in/zakharb/)
 
 <br><br>
-## 🟨 Support and Feedback
 
+## 🟨 Support Labshock
+Help us keep Labshock growing! Your contributions support ongoing development, documentation, and community resources.
 
-❤️ If you install Labshock, consider support the work ❤️   
-[![Buy me a kofi](https://shields.io/badge/kofi-Buy_a_coffee-ff5f5f?logo=ko-fi&style=for-the-badgeKofi)](https://ko-fi.com/zakharbernhardt)
+### Individual Contributions
+> Support Labshock with a small donation to fund new features and maintenance.  
+
+[![Support Labshock](https://shields.io/badge/Support-Labshock-yellow?logo=labshock&style=for-the-badge)](https://ko-fi.com/zakharbernhardt)
+
+### Sponsorship & Partnerships
+> Interested in sponsoring Labshock or collaborating on OT security projects?  
+
+[![Support Labshock](https://shields.io/badge/Sponsor-Labshock-yellow?logo=labshock&style=for-the-badge)](https://www.linkedin.com/in/zakharb/)
+  
 
 Have questions or need support? Visit our [Discord Server](https://discord.gg/bpmaQFfW76) or open an issue on [GitHub](https://github.com/zakharb/labshock/issues).
 
