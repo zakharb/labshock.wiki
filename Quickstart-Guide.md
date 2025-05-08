@@ -1,5 +1,3 @@
-# Labshock Quickstart guide
-
 Follow these steps to get your virtual ICS lab up and running.
 
 All main Distribution are supported: 
