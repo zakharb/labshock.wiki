@@ -83,8 +83,14 @@ cd labshock/labshock
 # Build Labshock
 docker-compose build
 
+# Build Labshock with Desktop
+docker compose build
+
 # Run Labshock
 docker-compose up
+
+# Run Labshock with Desktop
+docker compose up
 ```
 
 
