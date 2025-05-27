@@ -41,3 +41,19 @@ The documentation section provides resources for setting up, configuring, and us
 
 <img width="70%" src="https://github.com/user-attachments/assets/d38ebc14-83db-492a-a593-54a4e056e993" />
 
+### 🔶 License  
+
+The License provides full functionality of Labshock
+
+- go to Settings
+
+- click upload button and select "*.license" file
+
+- check name and organization, time
+
+- reboot the Lasbhock
+
+<img width="70%" src="https://github.com/user-attachments/assets/f3a11053-4436-4c1e-aa14-16fb61a6a5e6" />
+
+
+
