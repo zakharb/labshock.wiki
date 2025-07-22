@@ -37,7 +37,7 @@
 
 # [Pentest Service](https://github.com/zakharb/labshock/wiki/Pentest-service)
 - [Default Pentest](https://github.com/zakharb/labshock/wiki/Pentest-Service#default--pentest-station)
-- [Default Pentest](https://github.com/zakharb/labshock/wiki/Pentest-service#-pentest-fury)
+- [Pentest Fury](https://github.com/zakharb/labshock/wiki/Pentest-service#-pentest-fury)
 
 # [IDS Service](https://github.com/zakharb/labshock/wiki/IDS-service)
 - [Network Swiftness](https://github.com/zakharb/labshock/wiki/IDS-Service#-network-swiftness)
