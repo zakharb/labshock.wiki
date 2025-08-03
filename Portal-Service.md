@@ -21,6 +21,7 @@ Features:
 The documentation page contains links to all services: 
 
 - Portal Web Interface: [https://localhost](https://localhost)  
+- Login password: ‘labshock/labshock’
 
 <img width="70%" src="https://github.com/user-attachments/assets/b6aa8648-885e-45dd-a8b5-de7ddda22ff3" />
 
