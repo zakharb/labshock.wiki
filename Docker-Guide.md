@@ -3,7 +3,7 @@ This guide helps you use Docker effectively with Labshock.
 It focuses on practical commands, useful links, and common workflows for troubleshooting and managing your environment.
 
 <br><br>
-## 🟨 Common Docker Commands
+## 🟨 Common Commands
 
 ### 🔶 Information
 
