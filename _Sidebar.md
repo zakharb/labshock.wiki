@@ -2,7 +2,7 @@
 - [What You’ll Find Here](https://github.com/zakharb/labshock/wiki#-what-youll-find-here)
 - [Key Resources](https://github.com/zakharb/labshock/wiki#-key-resources)
 - [Join the Community](https://github.com/zakharb/labshock/wiki#-join-the-community)
-- [Support and Feedback](https://github.com/zakharb/labshock/wiki#-support-and-feedback)
+- [Support and Feedback](https://github.com/zakharb/labshock/wiki#-support-labshock)
 
 # [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
 - [Install Debian & Ubuntu](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-docker-on-debian--ubuntu)
