@@ -1,6 +1,7 @@
 
 This guide explains how to configure Labshock services, network settings, and volumes.  
-And how to manage services using docker commands.  
+Modify `docker-compose.yml` as needed and restart services for changes to take effect.  
+You can check how to configure each service in Service specific page  
 
 <br><br>
 ## 🟨 Networks Configuration
@@ -156,39 +157,3 @@ volumes:
   plc-data:
   ews-data:
 ```
-
-## 🟨 Commands
-Docker docs can be found here: [docker docs](https://docs.docker.com/reference/cli/docker/compose/)  
-Docker-compose docs can be found here: [docker-compose docs](https://docs.docker.com/reference/cli/docker/)  
-
-
-Check which services are running:
-```sh
-docker ps -a
-```
-
-Check statistics:
-```sh
-docker stats
-```
-
-Deploy Labshock using:
-```sh
-docker-compose up -d
-```
-To stop Labshock:
-```sh
-docker-compose down
-```
-To restart a specific service:
-```sh
-docker-compose restart <service_name>
-```
-To run bash inside container:
-```sh
-docker-compose exec -it <service_name> /bin/bash
-```
-
-Modify `docker-compose.yml` as needed and restart services for changes to take effect.  
-
-You can check how to configure each service in Service specific page
