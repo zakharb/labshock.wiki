@@ -13,39 +13,12 @@ SIEM Features in Labshock:
 
 <br><br>
 ## 🟨 Splunk
-
-Labshock supports **Splunk** as the SIEM platform. Splunk provides search and alert engines, visual dashboards for OT threat detection.
-
-Features:
-
-- Real-time search and alerting  
-- Custom dashboards for OT environments  
-- Prebuilt detections for OT attack patterns  
-
-Use Cases:
-
-* Detect and alert on unauthorized Modbus writes
-* Correlate Zeek IDS alerts with PLC activity
-* Track changes in network assets and services
-* Investigate anomalies across multiple data sources
+Splunk is a powerful SIEM platform designed to collect, index, and analyze log data from across your entire OT environment. Unlike traditional log management tools, Splunk provides advanced search capabilities, real-time alerting, and customizable dashboards tailored to industrial networks. Its flexible architecture allows you to ingest data from PLCs, SCADA systems, IDS tools, and custom Labshock services—enabling deep visibility into events and behaviors across your ICS infrastructure. With Splunk, you can detect security incidents, investigate anomalies, and gain actionable insights to protect and harden your OT network.
 
 ### 🔶 Setup
-- Add service in docker-compose.yml to use Splunk official image:
-
-```yaml
-  it-splunk:
-    image: splunk/splunk:latest
-    container_name: splunk
-    environment:
-      - SPLUNK_START_ARGS=--accept-license
-      - SPLUNK_PASSWORD=labshock
-    ports:
-      - "8443:8000"
-      - "514:514/udp"
-    networks:
-      it_network:
-        ipv4_address: 10.110.0.40
-```
+You need manually start service via portal
+- login to portal and go to IT page
+- press start button
 
 ### 🔶 Login
 
