@@ -57,12 +57,6 @@ Contact at [LinkedIn](https://www.linkedin.com/in/zakharb/) for licensing inquir
 
 <br>
 
-### 🔶 Why am I having problems running Labshock on a virtual machine (VM)?
-Labshock is designed to run with **Docker Desktop**, and VM environments are not officially supported.  
-Install Docker Desktop on your host machine and follow the [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide) for a stable setup.
-
-<br>
-
 ## Need More Help?
 - Check the [Wiki Documentation](https://github.com/zakharb/labshock/wiki) for detailed guides.
 - Watch tutorials on our [YouTube Channel](https://www.youtube.com/playlist?list=PLC93sRj_3EZ2Ydl1t5Kr6p4klYDLDEQUF).
