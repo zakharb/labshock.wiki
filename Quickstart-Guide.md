@@ -81,15 +81,9 @@ git clone https://github.com/zakharb/labshock.git
 cd labshock/labshock
 
 # Build Labshock
-docker-compose build
-
-# Build Labshock with Desktop
 docker compose build
 
 # Run Labshock
-docker-compose up
-
-# Run Labshock with Desktop
 docker compose up
 ```
 
@@ -103,11 +97,11 @@ Open your terminal and navigate to folder where Labshock located and run:
 # Pull and build
 git pull
 cd labshock
-docker-compose down -v
-docker-compose build
+docker compose down -v
+docker compose build
 
 # Run Labshock
-docker-compose up
+docker compose up
 ```
 
 
