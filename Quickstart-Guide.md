@@ -86,7 +86,26 @@ docker compose build
 # Run Labshock
 docker compose up
 ```
+<br><br>
+## 🟨 Run/Stop Labshock
 
+To start Labshock:
+
+```bash
+docker compose up
+```
+
+To start Labshock in background:
+
+```bash
+docker compose up -d
+```
+
+To stop Labshock:
+
+```bash
+docker compose --project-name labshock down 
+```
 
 <br><br>
 ## 🟨 Update Labshock
