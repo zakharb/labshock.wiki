@@ -31,15 +31,14 @@ You can start and connect to SEIMs via IT page.
 ### 🔶 Setup
 You need manually start service via portal
 - login to portal and go to IT page
-- hover to Splunk and press start button
+- hover to SIEM service and press start button
 - wait for start (first run can be longer)
 
 <img width="70%" src="https://github.com/user-attachments/assets/9854dcac-6d21-48d0-95ad-e50cfc5d2c03" />
 
 ### 🔶 Connect  
-You can connect to Splunk in two ways:
+You can connect to SIEM:
 - click connect via Portal page
-- or open the Splunk interface manually at: [http://localhost:8443](http://localhost:8443)
 <img width="70%" src="https://github.com/user-attachments/assets/5b4950ce-36e6-4d1c-baba-ba8e5c82f863" />
 
 
