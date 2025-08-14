@@ -51,4 +51,6 @@
 - [Tidal Collector](https://github.com/zakharb/labshock/wiki/Collector-Service#-tidal-collector)
 
 # [SIEM Service](https://github.com/zakharb/labshock/wiki/SIEM-service)
+- [Collectors setup](https://github.com/zakharb/labshock/wiki/SIEM-Service#-collectors-setup)
+- [SIEMs control](https://github.com/zakharb/labshock/wiki/SIEM-Service#-siems)
 - [Splunk](https://github.com/zakharb/labshock/wiki/SIEM-Service#-splunk)
