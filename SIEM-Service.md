@@ -26,7 +26,7 @@ You need first enable log forwarding in Tidal Collectors:
 
 <br><br>
 ## 🟨 SIEMs
-You can start and connect to SEIMs via IT page.
+You can start and connect to SIEMs via IT page.
 
 ### 🔶 Setup
 You need manually start service via portal
