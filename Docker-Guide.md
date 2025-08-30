@@ -21,7 +21,7 @@ docker stats
 To validate your `docker-compose.yml`
 
 ```bash
-docker-compose config
+docker compose config
 ```
 
 ### 🔶 Start & stop
@@ -41,7 +41,7 @@ docker compose up -d
 After editing `docker-compose.yml`, apply changes with:
 
 ```
-docker-compose up -d --build
+docker compose up -d --build
 ```
 
 To stop Labshock:
@@ -70,12 +70,12 @@ docker compose restart <service_name>
 ### 🔶 Logs & Stats
 Show logs for a service
 ```
-docker-compose logs <service>
+docker compose logs <service>
 ```
 
 Follow logs live
 ```
-docker-compose logs -f <service>
+docker compose logs -f <service>
 ```
 
 ### 🔶 Shell Access
@@ -83,7 +83,7 @@ docker-compose logs -f <service>
 To run bash inside container:
 
 ```
-docker-compose exec -it <service_name> /bin/bash
+docker compose exec -it <service_name> /bin/bash
 ```
 
 ### 🔶 Cleanups & Maintenance
