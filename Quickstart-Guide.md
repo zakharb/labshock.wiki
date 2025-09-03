@@ -106,6 +106,14 @@ To stop Labshock:
 ```bash
 docker compose --project-name labshock down 
 ```
+<br><br>
+## 🟨 Login Labshock
+
+To login (username/pwd: labshock):
+
+```bash
+https://localhost
+```
 
 <br><br>
 ## 🟨 Update Labshock
