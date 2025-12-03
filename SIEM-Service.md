@@ -89,4 +89,49 @@ To create Alert you must:
 
 <img width="70%" src="https://github.com/user-attachments/assets/66a04c03-d44e-4972-ab5d-20ec4d401cfa" />
 
+<br><br>
+## 🟨 ELK Stack
 
+The ELK Stack—Elasticsearch, Logstash, and Kibana—is a robust open-source SIEM alternative for OT environments. It allows you to ingest, parse, index, and visualize logs from PLCs, SCADA systems, IDS tools, and custom Labshock services. With ELK, you can perform real-time monitoring, create dashboards for visibility across your ICS network, and set alerts on suspicious events or anomalies. It’s particularly powerful for analyzing large volumes of industrial data and performing forensic investigations.
+
+### 🔶 Login  
+When Splunk is started you can login.  
+
+<img width="70%" src="https://github.com/user-attachments/assets/badac692-4421-4663-a846-332f39c6cc3a" />
+
+
+### 🔶 Recheck Collector configuration   
+Check that Syslog enabled and IP is correct:  
+(write correct IP and restart Labshock)
+
+<img width="70%" src="https://github.com/user-attachments/assets/1bd30777-40ec-4b33-b053-3eacbc5533df" />
+
+
+### 🔶 Configure index  
+You need to fix Index clustering problem to enable Index. 
+
+Go to Index Management:  
+
+<img width="70%" src="https://github.com/user-attachments/assets/75ff6454-ac0e-426f-a3b9-46e0933cb0c2" />
+
+Click Syslog Index:  
+
+<img width="70%" src="https://github.com/user-attachments/assets/ff7e9ce4-d6bd-4b50-b20a-6e35b3bb148b" />
+
+Disable clustering - put 0 to replicas:  
+
+<img width="70%" src="https://github.com/user-attachments/assets/dc22d2b7-f844-4605-88c3-edb3d0077912" />
+
+Click Discover Index:
+
+<img width="70%" src="https://github.com/user-attachments/assets/070076be-a291-4116-810e-274be4400d43" />
+
+<img width="70%" src="https://github.com/user-attachments/assets/1099ebcf-64db-4dbe-8011-f070b8ff7f71" />
+
+<img width="70%" src="https://github.com/user-attachments/assets/04d4ed57-dc11-40bc-a458-0d205b87cccc" />
+
+
+### 🔶 Enjoy the search and the Logs
+
+  
+<img width="70%" src="https://github.com/user-attachments/assets/e54458de-dc9a-417a-8f4a-51b32d97bd94" />
