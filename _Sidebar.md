@@ -54,3 +54,4 @@
 - [Collectors setup](https://github.com/zakharb/labshock/wiki/SIEM-Service#-collectors-setup)
 - [SIEMs control](https://github.com/zakharb/labshock/wiki/SIEM-Service#-siems)
 - [Splunk](https://github.com/zakharb/labshock/wiki/SIEM-Service#-splunk)
+- [ELK](https://github.com/zakharb/labshock/wiki/SIEM-Service#-elk-stack)
