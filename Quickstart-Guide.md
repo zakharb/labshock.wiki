@@ -59,7 +59,7 @@ docker compose up -d
 To stop Labshock:
 
 ```bash
-docker compose down 
+docker compose stop 
 ```
 <br><br>
 ## 🟨 Login Labshock
@@ -76,13 +76,9 @@ https://localhost
 Open your terminal and navigate to folder where Labshock located and run:
 
 ```bash
-# Pull and build
 git pull
-cd labshock
-docker compose down -v
+docker compose stop
 docker compose pull
-
-# Run Labshock
 docker compose up
 ```
 
