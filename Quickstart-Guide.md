@@ -1,9 +1,9 @@
 Follow these steps to get your virtual ICS lab up and running.
 
 All main Distribution are supported: 
-- Linux: Debian 12 / Ubuntu 24
-- Windows: 10/11
-- MacOS v15
+- Linux: Debian 12+ / Ubuntu 24+
+- Windows: 10+
+- MacOS v15+
 
 Also Labshock is working under ARM architecture 😎
 
@@ -13,41 +13,6 @@ Also Labshock is working under ARM architecture 😎
 
 - How to install Video: https://youtu.be/CGpizCGcHBc
 - Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
-- Run in terminal
-```bash
-#!/bin/bash
-set -e
-# Uninstall old Docker versions
-for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do
-    sudo apt-get remove -y $pkg || true
-done
-# Prepare system for Docker repository
-sudo apt-get update
-sudo apt-get install -y ca-certificates curl gnupg lsb-release
-
-# Add Docker's official GPG key
-sudo install -m 0755 -d /etc/apt/keyrings
-curl -fsSL https://download.docker.com/linux/$(. /etc/os-release && echo "$ID")/gpg | sudo tee /etc/apt/keyrings/docker.asc > /dev/null
-sudo chmod a+r /etc/apt/keyrings/docker.asc
-
-# Add Docker repository
-echo \
-  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/$(. /etc/os-release && echo "$ID") \
-  $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
-  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-
-# Update and install Docker
-sudo apt-get update
-sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
-
-# To run Docker without root privileges
-sudo groupadd docker
-sudo usermod -aG docker $USER
-newgrp docker
-
-echo "✅ Docker installation completed."
-docker --version
-```
 
 <br>
 
@@ -56,12 +21,7 @@ docker --version
 
 - How to install Video: https://youtu.be/7PkIeSX6q6g
 - Download the Docker Desktop [Image](https://docs.docker.com/get-started/introduction/get-docker-desktop/)
-- Open Installer
-- Follow instructions
-- Open Docker
-- ⚠️ Enable Host network in settings ⚠️
-
-<img width="50%" alt="Screenshot 2025-05-08 at 9 42 19 AM" src="https://github.com/user-attachments/assets/03b37bb0-24a3-46a2-9ae9-2503fd151d33" />
+- Open Installer & Follow instructions
 
 
 <br><br>
@@ -81,7 +41,7 @@ git clone https://github.com/zakharb/labshock.git
 cd labshock/labshock
 
 # Build Labshock
-docker compose build
+docker compose pull
 
 # Run Labshock
 docker compose up
@@ -125,7 +85,7 @@ Open your terminal and navigate to folder where Labshock located and run:
 git pull
 cd labshock
 docker compose down -v
-docker compose build
+docker compose pull
 
 # Run Labshock
 docker compose up
