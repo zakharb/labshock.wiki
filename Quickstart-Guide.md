@@ -33,17 +33,11 @@ Check Official installation [Guides](https://git-scm.com/book/en/v2/Getting-Star
 <br><br>
 ## 🟨 Install Labshock
 
-Open your terminal and run:
+Download Latest [Release](https://github.com/zakharb/labshock/releases)  
+Extract & open your terminal & run:
 
 ```bash
-# Clone repo
-git clone https://github.com/zakharb/labshock.git
-cd labshock/labshock
-
-# Build Labshock
 docker compose pull
-
-# Run Labshock
 docker compose up
 ```
 <br><br>
