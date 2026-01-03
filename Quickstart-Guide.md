@@ -59,7 +59,7 @@ docker compose up -d
 To stop Labshock:
 
 ```bash
-docker compose --project-name labshock down 
+docker compose down 
 ```
 <br><br>
 ## 🟨 Login Labshock
