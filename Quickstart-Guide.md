@@ -25,32 +25,18 @@ Also Labshock is working under ARM architecture 😎
 
 
 <br><br>
-## 🟨 Install Git
-
-Check Official installation [Guides](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-
-
-<br><br>
 ## 🟨 Install Labshock
 
 Open your terminal & run:
 
 ```bash
-git clone https://github.com/zakharb/labshock.git
-cd labshock
-docker compose pull
-docker compose up
+curl -O https://raw.githubusercontent.com/zakharb/labshock/main/docker-compose.yml
+docker compose pull & docker compose up -d
 ```
 <br><br>
 ## 🟨 Run/Stop Labshock
 
 To start Labshock:
-
-```bash
-docker compose pull & docker compose up
-```
-
-To start Labshock in background:
 
 ```bash
 docker compose pull & docker compose up -d
