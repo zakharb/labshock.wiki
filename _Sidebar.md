@@ -7,7 +7,6 @@
 # [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
 - [Install Debian & Ubuntu](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-docker-on-debian--ubuntu)
 - [Install MacOS & Windows](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-docker-desktop-on-macos--windows)
-- [Install Git](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-git)
 - [Install Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-labshock)
 - [Update Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-update-labshock)
 - [Cleanup Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-cleanup-labshock)
