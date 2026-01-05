@@ -11,7 +11,6 @@ Also Labshock is working under ARM architecture 😎
 
 ## 🟨 Install Docker on Debian & Ubuntu
 
-- How to install Video: https://youtu.be/CGpizCGcHBc
 - Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
 
 <br>
@@ -19,7 +18,6 @@ Also Labshock is working under ARM architecture 😎
 ## 🟨 Install Docker Desktop on MacOS & Windows
 > For full support required version > v4.34
 
-- How to install Video: https://youtu.be/7PkIeSX6q6g
 - Download the Docker Desktop [Image](https://docs.docker.com/get-started/introduction/get-docker-desktop/)
 - Open Installer & Follow instructions
 
