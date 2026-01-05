@@ -47,13 +47,13 @@ docker compose up
 To start Labshock:
 
 ```bash
-docker compose up
+docker compose pull & docker compose up
 ```
 
 To start Labshock in background:
 
 ```bash
-docker compose up -d
+docker compose pull & docker compose up -d
 ```
 
 To stop Labshock:
