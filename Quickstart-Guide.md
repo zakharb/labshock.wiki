@@ -11,15 +11,13 @@ Also Labshock is working under ARM architecture 😎
 
 ## 🟨 Install Docker on Debian & Ubuntu
 
-- Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
+Check Official installation [Guides](https://docs.docker.com/engine/install/debian/)
 
 <br>
 
 ## 🟨 Install Docker Desktop on MacOS & Windows
-> For full support required version > v4.34
 
-- Download the Docker Desktop [Image](https://docs.docker.com/get-started/introduction/get-docker-desktop/)
-- Open Installer & Follow instructions
+Install [Docker Desktop](https://docs.docker.com/get-started/introduction/get-docker-desktop/)
 
 
 <br><br>
@@ -72,16 +70,16 @@ docker compose up
 
 Stop all containers, remove images, volumes, etc
 ```bash
-# Stop all containers
+# stop all containers
 docker stop $(docker ps -aq)
-# Remove all stopped containers
+# remove all stopped containers
 docker rm $(docker ps -aq)
-# Removes all unused images
+# removes all unused images
 docker image prune -a  
-# Volumes & Network 
+# volumes & network 
 docker volume rm $(docker volume ls -q)
 docker network prune
-# Clean system
+# system prune
 docker system prune -a --volumes
 docker system df
 ```
