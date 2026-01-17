@@ -58,7 +58,6 @@ https://localhost
 Open your terminal and navigate to folder where Labshock located and run:
 
 ```bash
-git pull
 docker compose stop
 docker compose pull
 docker compose up
