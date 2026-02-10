@@ -27,7 +27,7 @@ Open your terminal & run:
 
 ```bash
 curl -O https://raw.githubusercontent.com/zakharb/labshock/main/docker-compose.yml
-docker compose pull & docker compose up -d
+docker compose pull && docker compose up -d
 ```
 <br><br>
 ## 🟨 Run/Stop Labshock
@@ -35,7 +35,7 @@ docker compose pull & docker compose up -d
 To start Labshock:
 
 ```bash
-docker compose pull & docker compose up -d
+docker compose pull && docker compose up -d
 ```
 
 To stop Labshock:
