@@ -7,6 +7,8 @@ All main Distribution are supported:
 
 Also Labshock is working under ARM architecture 😎
 
+Check Video how to [Install & Connect](https://youtu.be/nzEr3JM8H8g)
+
 <br>
 
 ## 🟨 Install Docker on Debian & Ubuntu
