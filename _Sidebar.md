@@ -1,8 +1,6 @@
 # [Home](https://github.com/zakharb/labshock/wiki#welcome-to-labshock-wiki)
-- [What You’ll Find Here](https://github.com/zakharb/labshock/wiki#-what-youll-find-here)
 - [Key Resources](https://github.com/zakharb/labshock/wiki#-key-resources)
 - [Join the Community](https://github.com/zakharb/labshock/wiki#-join-the-community)
-- [Support and Feedback](https://github.com/zakharb/labshock/wiki#-support-labshock)
 
 # [Quickstart Guide](https://github.com/zakharb/labshock/wiki/Quickstart-Guide)
 - [Install Debian & Ubuntu](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-docker-on-debian--ubuntu)
@@ -10,10 +8,6 @@
 - [Install Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-install-labshock)
 - [Update Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-update-labshock)
 - [Cleanup Labshock](https://github.com/zakharb/labshock/wiki/Quickstart-Guide#-cleanup-labshock)
-
-# [FAQ](https://github.com/zakharb/labshock/wiki/FAQ)
-- [General Questions](https://github.com/zakharb/labshock/wiki/FAQ#-general-questions)
-- [Troubleshooting](https://github.com/zakharb/labshock/wiki/FAQ#-troubleshooting)
 
 # [Docker Guide](https://github.com/zakharb/labshock/wiki/Docker-guide)
 - [Common Commandes](https://github.com/zakharb/labshock/wiki/Docker-Guide#-common-commands)
